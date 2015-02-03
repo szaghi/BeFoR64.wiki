@@ -22,6 +22,9 @@ that can be manually downloaded from the GitHub repository. However, to download
 git clone https://github.com/szaghi/BeFoR64
 ```
 Alternatively, you can directly download a release from GitHub server:
+#### v1.0.1
+###### Download [ZIP](https://github.com/szaghi/BeFoR64/archive/v1.0.1.zip) ball or [TAR](https://github.com/szaghi/BeFoR64/archive/v1.0.1.tar.gz) one
+Stable Release. Fully backward compatible.
 #### v1.0.0
 ###### Download [ZIP](https://github.com/szaghi/BeFoR64/archive/v1.0.0.zip) ball or [TAR](https://github.com/szaghi/BeFoR64/archive/v1.0.0.tar.gz) one
 Stable Release. Fully backward compatible.
