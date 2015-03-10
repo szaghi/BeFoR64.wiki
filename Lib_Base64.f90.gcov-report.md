@@ -1,15 +1,15 @@
 ### Gcov analysis of *./Lib_Base64.f90.gcov*
 
-|Metrics Analysis|||
+|Metrics Analysis| | |
 |--|--|--|
-|Number of executable lines                     |461||
+|Number of executable lines                     |461| |
 |Number of executed lines                       |420|91%|
 |Number of unexecuted lines                     |41|9%|
-|Number of average hits per executed lines      |4||
-|Number of procedures                           |31||
+|Number of average hits per executed lines      |4| |
+|Number of procedures                           |31| |
 |Number of executed procedures                  |24|77%|
 |Number of unexecuted procedures                |7|23%|
-|Number of average hits per executed procedures |2||
+|Number of average hits per executed procedures |2| |
 
 #### Executed procedures
 
