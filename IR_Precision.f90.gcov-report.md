@@ -1,7 +1,7 @@
 ### Gcov analysis of *./IR_Precision.f90.gcov*
 
 |Metrics Analysis|||
-|--|--|--|
+| --- | --- | --- |
 |Number of executable lines                     |313||
 |Number of executed lines                       |110|35%|
 |Number of unexecuted lines                     |203|65%|

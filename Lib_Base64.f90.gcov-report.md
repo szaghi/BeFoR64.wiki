@@ -1,7 +1,7 @@
 ### Gcov analysis of *./Lib_Base64.f90.gcov*
 
 |Metrics Analysis|||
-|--|--|--|
+| --- | --- | --- |
 |Number of executable lines                     |461||
 |Number of executed lines                       |420|91%|
 |Number of unexecuted lines                     |41|9%|
