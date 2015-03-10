@@ -1,4 +1,4 @@
-### Gcov analysis of *./Test_Driver.f90.gcov*
+### Gcov analysis of *Test_Driver.f90*
 
 |Metrics Analysis|||
 | --- | --- | --- |
