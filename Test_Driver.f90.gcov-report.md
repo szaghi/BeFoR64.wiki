@@ -7,7 +7,7 @@
 |Number of unexecuted lines                     |0|0%|
 |Number of average hits per executed lines      |1||
 
-![lines graph](Test_Driver.f90.gcov-lines_graph.svg)
+![lines graph](Test_Driver.f90.gcov-lines_graph.png)
 
 #### Executed procedures
 

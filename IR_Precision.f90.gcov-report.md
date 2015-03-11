@@ -11,9 +11,9 @@
 |Number of unexecuted procedures                |2|67%|
 |Number of average hits per executed procedures |1||
 
-![lines graph](IR_Precision.f90.gcov-lines_graph.svg)
+![lines graph](IR_Precision.f90.gcov-lines_graph.png)
 
-![procedures graph](IR_Precision.f90.gcov-procedures_graph.svg)
+![procedures graph](IR_Precision.f90.gcov-procedures_graph.png)
 
 #### Executed procedures
 
