@@ -11,6 +11,10 @@
 |Number of unexecuted procedures                |7|23%|
 |Number of average hits per executed procedures |2||
 
+![lines graph](Lib_Base64.f90.gcov-lines_graph.svg)
+
+![procedures graph](Lib_Base64.f90.gcov-procedures_graph.svg)
+
 #### Executed procedures
 
  + *subroutine* **encode_bits**: tested **14** times 

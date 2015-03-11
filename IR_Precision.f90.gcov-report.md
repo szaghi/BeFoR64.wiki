@@ -11,6 +11,10 @@
 |Number of unexecuted procedures                |2|67%|
 |Number of average hits per executed procedures |1||
 
+![lines graph](IR_Precision.f90.gcov-lines_graph.svg)
+
+![procedures graph](IR_Precision.f90.gcov-procedures_graph.svg)
+
 #### Executed procedures
 
  + *subroutine* **IR_init**: tested **1** times 

@@ -11,6 +11,10 @@
 |Number of unexecuted procedures                |30|100%|
 |Number of average hits per executed procedures |0||
 
+![lines graph](Lib_Pack_Data.f90.gcov-lines_graph.svg)
+
+![procedures graph](Lib_Pack_Data.f90.gcov-procedures_graph.svg)
+
 #### Executed procedures
 
 
