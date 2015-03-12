@@ -1,4 +1,4 @@
-### Gcov analysis of *Lib_Pack_Data.f90*
+### Coverage analysis of *Lib_Pack_Data.f90*
 
 |Metrics Analysis|||
 | --- | --- | --- |

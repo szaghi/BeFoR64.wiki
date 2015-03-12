@@ -1,4 +1,4 @@
-### Gcov analysis of *Test_Driver.f90*
+### Coverage analysis of *Test_Driver.f90*
 
 |Metrics Analysis|||
 | --- | --- | --- |

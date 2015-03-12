@@ -1,4 +1,4 @@
-### Gcov analysis of *IR_Precision.f90*
+### Coverage analysis of *IR_Precision.f90*
 
 |Metrics Analysis|||
 | --- | --- | --- |

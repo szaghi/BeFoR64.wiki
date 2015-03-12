@@ -1,4 +1,4 @@
-### Gcov analysis of *Lib_Base64.f90*
+### Coverage analysis of *Lib_Base64.f90*
 
 |Metrics Analysis|||
 | --- | --- | --- |
