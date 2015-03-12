@@ -11,9 +11,8 @@
 |Number of unexecuted procedures                |7|23%|
 |Number of average hits per executed procedures |2||
 
-![lines graph](Lib_Base64.f90.gcov-lines_graph.png)
-
-![procedures graph](Lib_Base64.f90.gcov-procedures_graph.png)
+[![lines](http://www.google.com/chart?cht=p&chs=300x150&chd=s:4F&chtt=Coverage%20of%20executable%20lines&chco=65C1FF|FF9260&chl=Executed%2091%25%7cUnexecuted%209%25)]()
+[![procedures](http://www.google.com/chart?cht=p&chs=300x150&chd=s:vO&chtt=Coverage%20of%20procedures%20%28in%20%25%29&chco=65C1FF|FF9260&chl=Executed%2077%25%7cUnexecuted23%25)]()
 
 #### Executed procedures
 

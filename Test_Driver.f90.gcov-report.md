@@ -7,7 +7,7 @@
 |Number of unexecuted lines                     |0|0%|
 |Number of average hits per executed lines      |1||
 
-![lines graph](Test_Driver.f90.gcov-lines_graph.png)
+[![lines](http://www.google.com/chart?cht=p&chs=300x150&chd=s:9A&chtt=Coverage%20of%20executable%20lines&chco=65C1FF|FF9260&chl=Executed%20100%25%7cUnexecuted%200%25)]()
 
 #### Executed procedures
 
