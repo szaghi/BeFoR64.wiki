@@ -11,8 +11,8 @@
 |Number of unexecuted procedures                |30|100%|
 |Number of average hits per executed procedures |0||
 
-[![lines](http://www.google.com/chart?cht=p&chs=300x150&chd=s:A9&chtt=Coverage%20of%20executable%20lines&chco=65C1FF|FF9260&chl=Executed%200%25%7cUnexecuted%20100%25)]()
-[![procedures](http://www.google.com/chart?cht=p&chs=300x150&chd=s:A9&chtt=Coverage%20of%20procedures%20%28in%20%25%29&chco=65C1FF|FF9260&chl=Executed%200%25%7cUnexecuted100%25)]()
+[![lines](http://www.google.com/chart?cht=p&chs=300x150&chd=s:A9&chtt=Coverage%20of%20executable%20lines&chdl=Executed%7cUnexecuted&chco=65C1FF|FF9260&chl=0%25%7c100%25)]()
+[![procedures](http://www.google.com/chart?cht=p&chs=300x150&chd=s:A9&chtt=Coverage%20of%20procedures&chdl=Executed%7cUnexecuted&chco=65C1FF|FF9260&chl=0%25%7c100%25)]()
 
 #### Executed procedures
 
